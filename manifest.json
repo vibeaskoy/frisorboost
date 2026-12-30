@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "FRISØRBOOST",
+  "short_name": "Frisørboost",
+  "description": "Motivasjon, mål og smarte verktøy for frisører.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14263a",
+  "theme_color": "#14263a",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
