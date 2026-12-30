@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14263a">
+  <meta name="description" content="FRISØRBOOST – personlig utvikling, motivasjon og mestring for frisører.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>FRISØRBOOST</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="FRISØRBOOST hjem"><span class="brand-mark">F</span><span>FRISØR<span class="brand-light">BOOST</span></span></a>
+      <button class="icon-button" id="installButton" hidden aria-label="Installer appen">＋</button>
+    </header>
+    <main>
+      <section class="welcome">
+        <p class="eyebrow" id="todayLabel">DIN DAG · DIN UTVIKLING</p>
+        <h1>Hei! <span class="wave">✦</span><br>Du har dette.</h1>
+        <p class="muted">Mer flyt. Mer mestring. Mer frisørglede.</p>
+      </section>
+      <section class="boost-card">
+        <div class="card-topline"><span>DAGENS BOOST</span><span class="spark">✦</span></div>
+        <blockquote id="dailyQuote">Du trenger ikke være perfekt. Du trenger bare å fortsette å vokse.</blockquote>
+        <p class="quote-footer">Et lite steg er også fremgang.</p>
+        <button class="text-button" id="newQuoteButton">Gi meg en ny boost <span>↗</span></button>
+      </section>
+      <section class="section-heading"><div><p class="eyebrow">GLOW FROM WITHIN</p><h2>Utforsk BOOST-universet</h2></div></section>
+      <div class="feature-grid">
+        <button class="feature-card feature-goals" data-open="yourself"><span class="feature-icon">✧</span><strong>BOOST YOURSELF</strong><small>Selvtillit, mål og personlig vekst.</small></button>
+        <button class="feature-card" data-open="motivation"><span class="feature-icon">☀</span><strong>BOOST MOTIVATION</strong><small>Inspirasjon, mindset og arbeidsglede.</small></button>
+        <button class="feature-card" data-open="customer"><span class="feature-icon">♡</span><strong>BOOST CUSTOMER</strong><small>Kommunikasjon og gode kundeopplevelser.</small></button>
+        <button class="feature-card" data-open="business"><span class="feature-icon">↗</span><strong>BOOST BUSINESS</strong><small>Salg, produktanbefaling og markedsføring.</small></button>
+        <button class="feature-card" data-open="wellness"><span class="feature-icon">☾</span><strong>BOOST WELLNESS</strong><small>Ro, pust, balanse og små pauser.</small></button>
+        <button class="feature-card" data-open="together"><span class="feature-icon">♡</span><strong>BOOST TOGETHER</strong><small>Teamfølelse og godt arbeidsmiljø.</small></button>
+      </div>
+      <section class="pause-banner">
+        <div><p class="eyebrow">HUSK DEG SELV OGSÅ</p><h2>Trenger du en liten pause?</h2><p class="muted">Pust ut. Senk skuldrene. Start på nytt.</p></div>
+        <button class="pause-button" id="pauseButton" aria-label="Start pause">Ⅱ</button>
+      </section>
+      <section class="section-heading"><div><p class="eyebrow">LÆR LITT · VOKS MYE</p><h2>BOOST SCHOOL</h2></div></section>
+      <button class="feature-card school-card" data-open="school"><span class="feature-icon">✦</span><strong>Små kurs. Stor utvikling.</strong><small>3–5 minutter med konkrete tips, eksempler fra salongen og en liten utfordring du kan teste i dag.</small><span class="text-button">Utforsk minikursene ↗</span></button>
+      <section class="section-heading"><div><p class="eyebrow">ET LITE STEG I DAG</p><h2>Dagens fokus</h2></div></section>
+      <div class="focus-card"><span class="focus-dot"></span><p>Hva er én ting du kan gjøre i dag som bringer deg nærmere den frisøren og personen du ønsker å være?</p><button class="text-button" data-open="yourself">Utforsk din utvikling ↗</button></div>
+    </main>
+    <nav class="bottom-nav" aria-label="Hovedmeny">
+      <button class="nav-item active" data-home><span>⌂</span><small>Hjem</small></button>
+      <button class="nav-item" data-open="yourself"><span>✧</span><small>Utvikling</small></button>
+      <button class="nav-item" data-open="school"><span>✦</span><small>School</small></button>
+      <button class="nav-item" data-open="wellness"><span>☾</span><small>Wellness</small></button>
+      <button class="nav-item" data-open="more"><span>＋</span><small>Mer</small></button>
+    </nav>
+  </div>
+  <dialog id="panelDialog" class="panel-dialog">
+    <div class="dialog-head"><div><p class="eyebrow" id="panelEyebrow">FRISØRBOOST</p><h2 id="panelTitle">Utforsk</h2></div><button class="close-button" id="closeDialog" aria-label="Lukk">×</button></div>
+    <div id="panelContent"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
